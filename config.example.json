@@ -1,0 +1,38 @@
+{
+  "resumePath": "/Users/divyansh/Downloads/divyansh_resume (1).pdf",
+  "yourName": "Divyansh",
+  "yourEmail": "",
+  "portfolioUrl": "",
+  "linkedinUrl": "",
+  "githubUrl": "",
+  "targetRoles": [
+    "Frontend Engineer",
+    "Backend Engineer",
+    "Full-stack Engineer"
+  ],
+  "batchYears": [
+    2024,
+    2025,
+    2026
+  ],
+  "ycOnlyHiring": false,
+  "ycIndustryKeywords": [],
+  "web3Keywords": [
+    "web3",
+    "crypto",
+    "blockchain",
+    "defi",
+    "stablecoin",
+    "wallet",
+    "solana",
+    "ethereum",
+    "zk",
+    "rollup",
+    "token"
+  ],
+  "requestDelayMs": 700,
+  "maxYcCompanies": 25,
+  "maxWeb3Companies": 25,
+  "enrichCompanyWebsites": true,
+  "suggestEmailPatterns": false
+}

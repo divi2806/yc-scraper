@@ -1,0 +1,21 @@
+{
+  "name": "founder-outreach-scraper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Collect public YC and web3 startup leads, enrich contact signals, and generate reviewable outreach drafts.",
+  "scripts": {
+    "scrape": "node src/cli.js all",
+    "yc": "node src/cli.js yc",
+    "web3": "node src/cli.js web3",
+    "drafts": "node src/cli.js drafts",
+    "check": "node src/cli.js check"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
